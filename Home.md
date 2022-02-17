@@ -14,7 +14,7 @@ now you can use all commands of Termux bin folder from T-UI!
 This needs to be done for every session like if TUI app re-launchs or the phone is rebooted etc.. so you can just add an **alias** called init as failsafe: <br>
 `alias --add init export PATH=$PATH:/data/data/com.termux/files/usr/bin/:/data/data/com.termux/files/usr/bin/applets`
 
-🔍 even if you do not have root privileges, you can still execute some TERMUX commands, following guide at this link (remove the white space after the first dot): github. com/v1nc/T-UI-Expert/wiki/Termux-integration 
-At point 4 you have to install TEL: api  (u have to install it before TEL!) and TEL instead, the rest of the guide is correct.
-Compared to the guide described above (using the su command), in this case - at least on my device - I need to have TEL running in the background in order to use termux commands, using the following syntax:
-termux COMMAND
+🔍 even if you do not have root privileges, you can still execute some TERMUX commands, following guide at this link: [T-UI Expert Termux integration](https://github.com/v1nc/T-UI-Expert/wiki/Termux-integration).<br>
+At point 4 you have to install **TEL: api** and **TEL** instead: remember to install TEL:api before TEL. The rest of the guide is correct.<br>
+Compared to the guide described above (3️⃣: using the `su` command), in this case - at least on my device - I need to have TEL running in the background in order to use termux commands, using the following syntax:<br>
+`termux COMMAND`
