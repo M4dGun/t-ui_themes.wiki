@@ -5,7 +5,7 @@
 2️⃣ run `cal` to view the calendar for current month.
 You can use "cal 2021" or "cal 01 1998" to view specific calendars
 
-3️⃣ Even though there is a TUI-Expert + Termux Exported available for this, if you have installed **TEL:api** (for first), **TEL** (and you have completed the installation with `tel-setup` from TEL) and you are **rooted** then export Termux user bin folder into the PATH from T-UI:<br>
+3️⃣ **__About TERMUX commands in T-UI__**: if you have installed **TEL:api** (for first), **TEL** (and you have completed the installation with `tel-setup`) and you are **rooted** then export Termux user bin folder into the PATH from T-UI:<br>
 `export PATH=$PATH:/data/data/com.termux/files/usr/bin/`
 
 Type in `su` to get sudo access;
